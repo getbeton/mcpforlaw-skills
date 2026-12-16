@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "mcp-for-law",
+  "displayName": "MCP for Law",
+  "version": "0.1.0",
+  "description": "US law for AI agents: search, read and cite federal and state statutes, regulations, court rules, court opinions and SEC documents from official sources. Check the citations in a brief, research Delaware precedent, build a 50-state survey, track rule changes and watch a docket.",
+  "author": {
+    "name": "MCP for Law",
+    "email": "new@mcpforlaw.com",
+    "url": "https://mcpforlaw.com"
+  },
+  "homepage": "https://mcpforlaw.com/mcp/",
+  "repository": "https://github.com/getbeton/mcpforlaw-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal-research",
+    "law",
+    "statutes",
+    "case-law",
+    "citations",
+    "regulations",
+    "sec",
+    "mcp",
+    "legal-ai"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://mcpforlaw.com/docs/",
+  "supportUrl": "https://mcpforlaw.com/contact/",
+  "privacyPolicyUrl": "https://mcpforlaw.com/privacy/",
+  "termsOfServiceUrl": "https://mcpforlaw.com/terms/"
+}

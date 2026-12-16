@@ -1,0 +1,19 @@
+name: test
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "41 6 * * 1"
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Use the live tool list
+        run: curl -fsS https://app.mcpforlaw.com/api/v1/tools -o test/tools.json
+      - run: python -m unittest discover -s test -v

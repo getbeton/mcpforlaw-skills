@@ -1,0 +1,16 @@
+{
+  "name": "mcp-for-law",
+  "description": "MCP for Law: legal research skills and the MCP server for AI agents.",
+  "owner": {
+    "name": "MCP for Law",
+    "email": "new@mcpforlaw.com",
+    "url": "https://mcpforlaw.com"
+  },
+  "plugins": [
+    {
+      "name": "mcp-for-law",
+      "source": ".",
+      "description": "US law for AI agents: search, read and cite federal and state statutes, regulations, court rules, court opinions and SEC documents from official sources. Check the citations in a brief, research Delaware precedent, build a 50-state survey, track rule changes and watch a docket."
+    }
+  ]
+}
