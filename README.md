@@ -142,4 +142,6 @@ Fork this repository and copy a skill. A good legal research skill:
 - [mcpforlaw-js](https://github.com/getbeton/mcpforlaw-js): TypeScript client, CLI and stdio MCP bridge
 - [mcpforlaw-py](https://github.com/getbeton/mcpforlaw-py): Python client and CLI
 
+More from [Beton](https://getbeton.ai/): [Sell to State](https://www.selltostate.com/) (government tenders), [Sell to Scientists](https://selltoscientists.com/), [Handld](https://handld.org/), [Vobo](https://vobo.dev/) (human review for AI output).
+
 MCP for Law is built by [Beton](https://getbeton.ai/). Licence: MIT. Each source of the legal documents keeps its own licence terms; they pass through to you.
