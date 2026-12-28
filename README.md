@@ -125,6 +125,14 @@ Setup for each client: [mcpforlaw.com/docs/quickstart](https://mcpforlaw.com/doc
 
 The free plan gives 5 searches and 2 agent plans a week, with most metadata and the full text hidden. That is enough to try `check-citations-in-a-brief` on a short text; a 50-state survey needs a paid plan. When a limit is hit, the skills show the plan step and stop. [Plans](https://mcpforlaw.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=mfl-public-repos&utm_content=mcpforlaw-skills).
 
+## What the plugin runs, sends and stores
+
+- It runs no local code. The skills are Markdown instructions; the plugin adds one remote MCP server, `https://app.mcpforlaw.com/api/mcp` (Streamable HTTP).
+- Your client signs in with OAuth 2.1 (or an API key that you add). The server gets the tool calls of your agent: queries, filters, citations, document ids and the texts that you give to `verify_citations`.
+- It stores your lists, saved searches and alert settings in your MCP for Law account. A saved search with an alert sends a daily or weekly email to your account email.
+- Write tools change data only in your own account: `create_list`, `add_list_items`, `create_saved_search` (create); `update_list`, `update_saved_search` (change); `delete_list`, `remove_list_items`, `delete_saved_search` (delete, no undo); `check_updates` (marks results as seen); `create_checkout_link` (a payment link for you; the agent does not pay).
+- Operator: PGS Scheben, Inc. Privacy policy: https://mcpforlaw.com/privacy/ . Terms: https://mcpforlaw.com/terms/ . Support: https://mcpforlaw.com/contact/ or hello@mcpforlaw.com.
+
 ## Write your own skill
 
 Fork this repository and copy a skill. A good legal research skill:

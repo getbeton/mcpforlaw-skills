@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mcp-for-law",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "US law for AI agents: search, read and cite federal and state statutes, regulations, court rules, court opinions and SEC documents from official sources. Check the citations in a brief, research Delaware precedent, build a 50-state survey, track rule changes and watch a docket.",
   "author": {
     "name": "MCP for Law",
